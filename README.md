@@ -99,7 +99,6 @@ Me muevo entre el hardware y el software: diseño PCBs, programo FPGAs y robots 
 ![Top lenguajes](https://github-readme-stats.vercel.app/api/top-langs/?username=0xaleberleon&layout=compact&theme=tokyonight&hide_border=true)
  
 </div>
- 
 ---
  
 <div align="center">
@@ -107,3 +106,4 @@ Me muevo entre el hardware y el software: diseño PCBs, programo FPGAs y robots 
 📫 Encuéntrame en [GitHub](https://github.com/0xaleberleon)
  
 </div>
+
