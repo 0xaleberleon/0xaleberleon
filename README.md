@@ -73,10 +73,7 @@ Me muevo entre el hardware y el software: diseño PCBs, programo FPGAs y robots 
 ### 🌐 Desarrollo web y apps
 | Proyecto | Descripción | Tecnologías |
 |---|---|---|
-| **SMARTFOOD** | Portal de mercado de alimentos locales (práctica de Programación Web) | Laravel |
-| **bd_mares** | Aplicación web para gestionar registros de bases de datos marinas | Java Servlets, JSP, MySQL |
 | **Panel web autoalojado** | Autenticación, cookies, panel de administración y minijuegos (Buscaminas, Wordle, Snake, Flappy Bird) | PHP, MySQL |
-| **Corner Spots** | App nativa para iOS y Android | Xcode, Android Studio |
  
 ### 🎮 Juegos y experimentos
 - **Juego narrativo de terror psicológico** ambientado en un instituto: fases ramificadas, texto tipo máquina de escribir, efectos CRT y tonos de 18 Hz (Godot + Arcweave)
@@ -93,11 +90,6 @@ Me muevo entre el hardware y el software: diseño PCBs, programo FPGAs y robots 
  
 ---
  
-## 💡 Emprendimiento
- 
-Proyecto **MegaTech** (tecnología reacondicionada) en Innovación Empresarial: Business Model Canvas, encuestas a compradores y pitch de ciberseguridad asequible para pymes.
- 
----
  
 ## 📊 GitHub stats
  
