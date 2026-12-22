@@ -29,7 +29,7 @@ Me muevo entre el hardware y el software: diseño PCBs, programo FPGAs, microcon
 | 🎮 **[Beatstar en FPGA](https://github.com/0xaleberleon/beatstar-fpga)** | Juego de ritmo con el vídeo VGA (1024×576) generado íntegramente en hardware sobre una Nexys 4 DDR | VHDL, Vivado, Vitis HLS, MicroBlaze, AXI |
 | ✈️ **[Horizonte artificial con IMU + GPS](https://github.com/0xaleberleon/horizonte-artificial-imu-gps)** | Firmware en tiempo real que muestra cabeceo, alabeo y rumbo de una aeronave en una STM32F429I-Discovery | C, FreeRTOS, STM32, SPI, I2C, UART |
 | 🦾 **[Acceso remoto a un brazo RIOS](https://github.com/0xaleberleon/RIOS-remote-access)** | Cliente que controla a distancia un brazo robótico traduciendo comandos serie a tramas de bus CAN | C++, Mbed OS, CAN 2.0B, PlatformIO, Python |
-| 🛡️ **[Laboratorio de Active Directory](https://github.com/0xaleberleon/active-directory-lab)** | Dominio propio en red aislada para reproducir cinco ataques, detectar su rastro en los eventos de Windows y corregirlos | Windows Server 2022, Windows 11, Kali Linux, VirtualBox |
+| 🛡️ **[Laboratorio de Active Directory](https://github.com/0xaleberleon/active-directory-lab)** *(en desarrollo)* | Dominio propio en red aislada para reproducir cinco ataques, detectar su rastro en los eventos de Windows y corregirlos | Windows Server 2022, Windows 11, Kali Linux, VirtualBox |
 
 ---
 
